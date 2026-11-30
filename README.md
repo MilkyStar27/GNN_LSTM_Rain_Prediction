@@ -4,4 +4,4 @@ pip install pandas numpy scikit-learn matplotlib torch tabulate
 
 Then, download rain_prediction_GNN_LSTM.py
 Next, download the file Peachtree_365.csv
-Finlly, run the code. Code uses random seed, so results may vary from what was presented after model training.
+Finally, run the code. Code uses random seed, so results may vary from what was presented after model training.
