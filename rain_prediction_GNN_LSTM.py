@@ -20,7 +20,7 @@ from sklearn.metrics import (accuracy_score, precision_score, recall_score, f1_s
 warnings.filterwarnings("ignore", category=UserWarning)
 
 #CONFIG
-CSV_FILE = "Peachtree_365(2).csv"
+CSV_FILE = "Peachtree_365.csv"
 OUTPUT_DIR = "outputs_comparison"
 WINDOW = 7
 RAIN_THRESHOLD = 0.01  # inches; target is PRCP > threshold
