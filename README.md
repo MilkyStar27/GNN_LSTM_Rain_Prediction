@@ -2,11 +2,9 @@
 To run on your computer run the following command in your teminal:
 pip install pandas numpy scikit-learn matplotlib torch tabulate
 
-Download rainForcast.ipynb
 Then, download rain_prediction_GNN_LSTM.py
 Next, download the file Peachtree_365.csv
-Run rainForcast.ipynb in VS Code. This file uses 80/20 split and exponential distance weights.
-Finally, run the python file rain_prediction_GNN_LSTM.py in VS Code. Code uses import random, so results may vary from what was presented after model training.
+Finally, run the python file in VS Code. Code uses import random, so results may vary from what was presented after model training.
 
 Running the python file will create the project directory: outputs_comparison. This directory will store  generated output files.
 
